@@ -1,9 +1,13 @@
 # Download 
 
+## Get ARM tool chain
+
+Please visit to http://gnuarmeclipse.github.io/toolchain/install/ and install ARM Tool chain.
+
 ## Get kernel source code
 `git clone https://github.com/ncesnagoya/asp-gr_peach_gcc-mbed.git`
 
-## Get kernel Configurator 
+## Get kernel configurator for TOPPERS RTOS.
 
 `cd asp-gr_peach_gcc-mbed/asp-1.9.2-utf8/cfg/cfg`
 
