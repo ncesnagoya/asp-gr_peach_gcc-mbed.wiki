@@ -22,9 +22,9 @@ To run this program, type the following commands.
 
 `$ make depend; make`
 
-As you know, Arduino provides simple setup-loop programming style. The setup() is called at once when the program starts. After the function, loop() is called. In this example, multiple loop() functions can be defined such like loop1(), loop2(), ... , and loop5(). You should specify the number of loop() you use by 'LOOP_NUM' macro defined in arduino_app.h. For example, '#define LOOP_NUM 3' means that you should define loop1(), loop2() and loop3() in .cpp. Note that you don't need to add CRE_TSK which is static API to create a task in multitask_arduino.cfg because they are defined in ./mbed-lib/arduino-lib/core/arduino_main.cfg.
+As you know, Arduino provides simple setup-loop programming style. The setup() is called at once when the program starts. After the function, loop() is called. In this example, multiple loop functions can be defined such like loop1(), loop2(), ... , and loop5() in addition to loop(). You should specify the number of additional loop you use by 'ADDITIONAL_LOOP_NUM' macro defined in arduino_app.h. For example, '#define LOOP_NUM 2' means that you need to define loop1() and loop2() in the cpp file. Note that you don't need to add CRE_TSK, which is static API to create a task, in multitask_arduino.cfg because they are defined in ./mbed-lib/arduino-lib/core/arduino_main.cfg.
 
-In default, every loop() functions have same priority (LOOP_PRI = 5). If you expect that every loop() functions run concurrently, use a cyclic handler and irot_rdq() service call as used in this sample.
+In default, every loop functions including loop() have the same priority (LOOP_PRI = 5). If you expect that every loop functions run concurrently, use a cyclic handler and irot_rdq() service call as used in this sample.
 
 For more detail specification, refer the specification of TOPPERS/ASP kernel.
 
