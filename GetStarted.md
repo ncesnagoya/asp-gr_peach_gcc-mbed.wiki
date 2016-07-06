@@ -36,7 +36,7 @@
 
 9. During compilation, the following dialog is presented. **NOTICE: Compilation may takes over 2 minites at the first time. Do not close the window and please wait to finish! **
 
-![build_target](https://raw.github.com/wiki/ncesnagoya/asp-gr_peach_gcc-mbed/images/build_target.png)
+![compile](https://raw.github.com/wiki/ncesnagoya/asp-gr_peach_gcc-mbed/images/compile.png)
 
 10. When compilation is finished, the following dialog is presented.
 
