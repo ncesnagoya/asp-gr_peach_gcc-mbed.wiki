@@ -1,8 +1,8 @@
-# Get Started!
+# Get Started by using web compiler
 
-## Web compiler
+## The Renesas web compiler
 
-- The Renesas web compiler provided by Renesas Electronics Corporation is a web browser-based development environment for Gadget RENESAS boards including GR-PEACH.
+- The Renesas web compiler provided by Renesas Electronics Corporation is a web browser based development environment for Gadget RENESAS boards including GR-PEACH.
 - It enables application developers to make and build their programs without installing cross compilers on their host computer.
 - Fortunately for everyone, it's free of charge! Therefore, it's the easiest way to try programming for GR-PEACH.
 
@@ -10,7 +10,7 @@
 
 ## How to build by using Web compiler
 
-(1) Visit the web site of the web compiler (http://gadget.renesas.com/en/).
+(1) Visit the website of the web compiler (http://gadget.renesas.com/en/).
 
 ![website](https://raw.github.com/wiki/ncesnagoya/asp-gr_peach_gcc-mbed/images/website.png)
 
@@ -50,7 +50,7 @@
 
 ![binfile](https://raw.github.com/wiki/ncesnagoya/asp-gr_peach_gcc-mbed/images/binfile.png)
 
-(12) Connect your GR-PEACH to your computer by a micro USB cable. The _MBED_ device would be shown in your computer.
+(12) Connect your GR-PEACH to your computer by a micro USB cable. The _MBED_ device would be shown on your computer.
 
 (13) Right ｃlick the file, and select _download_. Then, save it to the _MBED_ device.
 
