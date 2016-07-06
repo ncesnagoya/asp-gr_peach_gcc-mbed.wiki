@@ -2,9 +2,9 @@
 
 ## Web compiler
 
-- The web compiler provided by RENESAS Electronics Corporation is a web browser-based development environment for Gadget RENESAS boards including GR-PEACH.
-- It enables application developers to make and build programs without installing cross compilers in your host computer.
-- Fortunately for everyone, it's free of charge! Therefore, it's the best way to try programming for GR-PEACH.
+- The Renesas web compiler provided by Renesas Electronics Corporation is a web browser-based development environment for Gadget RENESAS boards including GR-PEACH.
+- It enables application developers to make and build their programs without installing cross compilers on their host computer.
+- Fortunately for everyone, it's free of charge! Therefore, it's the easiest way to try programming for GR-PEACH.
 
 ![webcompiler](https://raw.github.com/wiki/ncesnagoya/asp-gr_peach_gcc-mbed/images/webcompiler.png)
 
@@ -14,7 +14,7 @@
 
 ![website](https://raw.github.com/wiki/ncesnagoya/asp-gr_peach_gcc-mbed/images/website.png)
 
-(2) Click "Guest Log In". If you will use web compiler as usual development environment for GR-PEACH, I recommend you to  register to My Renesas for getting a new account.
+(2) Click "Guest Log In". If you will use the web compiler as a usual development environment for GR-PEACH, I recommend you to register to My Renesas for getting a new account.
 
 (3) If you logged in the web compiler as a guest, Select "Accept".
 
