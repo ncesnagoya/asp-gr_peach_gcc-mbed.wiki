@@ -8,7 +8,7 @@
 
 ![webcompiler](https://raw.github.com/wiki/ncesnagoya/asp-gr_peach_gcc-mbed/images/webcompiler.png)
 
-## How to build at Web compiler
+## How to build by using Web compiler
 
 (1) Visit the web site of the web compiler (http://gadget.renesas.com/en/).
 
@@ -58,7 +58,7 @@
 
 (14) Wait for a minute, and Push the _Reset_ button.
 
-## Trying other examples
+## Trying to build other examples
 
 (1) To change the target program, open the _build_target_ file. Specify the name of an example program. In the following window, _multitask_arduino_ is specified as the target program.
 
