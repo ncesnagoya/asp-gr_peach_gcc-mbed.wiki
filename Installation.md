@@ -31,5 +31,6 @@ Type the following command in your terminal, or download the zip file and unzip 
 ### Source code
 
 You can get the source code of the kernel configurator at http://toppers.jp/cfg-download.html. 
-
 Please read TOPPERS License (http://toppers.jp/en/license.html) before re-distribution of your modified source code.
+
+Continue to [Running example programs](https://github.com/ncesnagoya/asp-gr_peach_gcc-mbed/wiki/Running-example-programs).
