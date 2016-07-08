@@ -52,11 +52,15 @@
 
 (12) Connect your GR-PEACH to your computer by a micro USB cable. The _MBED_ device would be shown on your computer.
 
+![connection](https://raw.github.com/wiki/ncesnagoya/asp-gr_peach_gcc-mbed/images/connection.png)
+
 (13) Right ｃlick the file, and select _download_. Then, save it to the _MBED_ device.
 
 ![downloadbin](https://raw.github.com/wiki/ncesnagoya/asp-gr_peach_gcc-mbed/images/downloadbin.png)
 
 (14) Wait for a minute, and Push the _Reset_ button.
+
+![exetution](https://raw.github.com/wiki/ncesnagoya/asp-gr_peach_gcc-mbed/images/execution.png)
 
 ## Trying to build other examples
 
@@ -71,5 +75,7 @@
 (3) You can find _multitask_arduino.bin_ at the Explore.
 
 ![binfile2](https://raw.github.com/wiki/ncesnagoya/asp-gr_peach_gcc-mbed/images/binfile2.png)
+
+(4) Download the binary file to the _MBED_ device. Wait for a minute, and Push the _Reset_ button.
 
 Enjoy!
