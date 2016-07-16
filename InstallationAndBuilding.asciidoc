@@ -28,6 +28,8 @@ Type the following command in your terminal, or download the zip file and unzip 
 
 `$ wget http://toppers.jp/download.cgi/cfg-linux-static-1_9_5.gz`
 
+`$ tar zxvf cfg-linux-static-1_9_5.gz`
+
 ### Source code
 
 You can get the source code of the kernel configurator at http://toppers.jp/cfg-download.html. 
