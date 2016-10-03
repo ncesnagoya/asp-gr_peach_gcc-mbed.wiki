@@ -50,11 +50,11 @@
 
 ![binfile](https://raw.github.com/wiki/ncesnagoya/asp-gr_peach_gcc-mbed/images/binfile.png)
 
-(12) Connect your GR-PEACH to your computer by a micro USB cable. The _MBED_ device would be shown on your computer.
+(12) Connect your GR-PEACH to your computer by a micro USB cable. The _MBED_ device would be shown on your computer. If you use Windows PC and your GR-PEACH is not recognized as _MBED_ device, please see https://developer.mbed.org/handbook/Windows-serial-configuration and install the USB-Serial device driver.
 
 ![connection](https://raw.github.com/wiki/ncesnagoya/asp-gr_peach_gcc-mbed/images/connection.png)
 
-(13) Right ｃlick the file, and select _download_. Then, save it to the _MBED_ device.
+(13) Click right button on the file, and select _download_. Then, save it to the _MBED_ device.
 
 ![downloadbin](https://raw.github.com/wiki/ncesnagoya/asp-gr_peach_gcc-mbed/images/downloadbin.png)
 
